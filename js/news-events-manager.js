@@ -50,7 +50,7 @@ const SAMPLE_EVENTS = [
 <ul><li>Requirement: Grade 12 Certificate + Diploma in IT or Computer Science</li></ul>
 
 <h3>How to Apply</h3>
-<p>Submit your application letter, updated CV, Grade 12 certificate, and professional qualifications to the Registrar Administration at <a href="mailto:lusakasouthuniversity@gmail.com">lusakasouthuniversity@gmail.com</a> or deliver in person to our campus addressed to:</p>
+<p>Submit your application letter, updated CV, Grade 12 certificate, and professional qualifications to the Registrar Administration at <a href="mailto:registrar.office@lsc.zm">registrar.office@lsc.zm</a> or deliver in person to our campus addressed to:</p>
 <p>Registrar<br>Lusaka South University College<br>Stand 3073 Foxdale, Corner of Zambezi and Mutumbi Roads<br>Lusaka, Zambia</p>
 <p><strong>Closing Date: 30th September 2026</strong></p>
 <p>For full details, download the official <a href="docs/LSUC_Job_Vacancies_Oct_2026.pdf" target="_blank">Vacancy Announcement PDF</a>.</p>`,
@@ -58,7 +58,7 @@ const SAMPLE_EVENTS = [
         author: "Registrar Administration",
         pdfLink: "docs/LSUC_Job_Vacancies_Oct_2026.pdf",
         pdfLinkLabel: "View Vacancy Announcement (PDF)",
-        applyLink: "mailto:lusakasouthuniversity@gmail.com?subject=Job%20Application%20-%20LSUC%20Vacancy%20(Oct%202026)",
+        applyLink: "mailto:registrar.office@lsc.zm?subject=Job%20Application%20-%20LSUC%20Vacancy%20(Oct%202026)",
         featured: true
     },
     {
@@ -147,7 +147,7 @@ const SAMPLE_EVENTS = [
       </div>
       <div style="display:flex; align-items:center; gap:8px;">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a7f3d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        <span><strong>Email:</strong> lusakasouthuniversity@gmail.com</span>
+        <span><strong>Email:</strong> applications@lsc.edu.zm</span>
       </div>
       <div style="display:flex; align-items:center; gap:8px;">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a7f3d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
@@ -196,7 +196,7 @@ const SAMPLE_EVENTS = [
         date: "2025-09-15",
         category: "Latest News",
         shortDescription: "Registration for the 2026 academic year is now open. Students can apply online or visit our campus for assistance with the enrollment process.",
-        fullDescription: "<p>Lusaka South University College is now accepting applications for the 2026 academic year across all schools and programs.</p><h3>Important Dates:</h3><ul><li><strong>Application Opening:</strong> September 15, 2025</li><li><strong>Early Bird Deadline:</strong> November 30, 2025</li><li><strong>Final Deadline:</strong> January 15, 2026</li><li><strong>Classes Begin:</strong> February 2, 2026</li></ul><h3>How to Apply:</h3><ol><li>Visit our online application portal at <a href='https://srms.lsc.edu.zm/applications/undergraduate_application'>srms.lsc.edu.zm</a></li><li>Complete the application form with accurate information</li><li>Submit required documents (academic transcripts, ID copy, passport photo)</li><li>Pay the application fee through the online payment system</li></ol><p>For assistance, visit our admissions office or contact us at admissions@lsc.edu.zm</p>",
+        fullDescription: "<p>Lusaka South University College is now accepting applications for the 2026 academic year across all schools and programs.</p><h3>Important Dates:</h3><ul><li><strong>Application Opening:</strong> September 15, 2025</li><li><strong>Early Bird Deadline:</strong> November 30, 2025</li><li><strong>Final Deadline:</strong> January 15, 2026</li><li><strong>Classes Begin:</strong> February 2, 2026</li></ul><h3>How to Apply:</h3><ol><li>Visit our online application portal at <a href='https://srms.lsc.edu.zm/applications/undergraduate_application'>srms.lsc.edu.zm</a></li><li>Complete the application form with accurate information</li><li>Submit required documents (academic transcripts, ID copy, passport photo)</li><li>Pay the application fee through the online payment system</li></ol><p>For assistance, visit our admissions office or contact us at applications@lsc.edu.zm</p>",
         image: "./img/enrollment.jpeg",
         author: "Admissions Office",
         featured: false

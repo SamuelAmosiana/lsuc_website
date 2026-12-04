@@ -6114,14 +6114,15 @@
                             <a href="tel:+260770359518">+260 770 359518</a><br>
                             <a href="tel:+260764905317">+260 764 905317</a><br>
                             <a href="tel:+260770581365">+260 770 581365</a><br>
-                            <strong>Email:</strong> <a href="mailto:lusakasouthuniversity@gmail.com">lusakasouthuniversity@gmail.com</a>
+                            <strong>Email:</strong> <a href="mailto:registrar.office@lsc.zm">registrar.office@lsc.zm</a><br>
+                            <a href="mailto:applications@lsc.edu.zm">applications@lsc.edu.zm</a>
                         </p>
                     </div>
                     <div class="card">
                         <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
                         <h3>Admissions Office</h3>
                         <p><strong>Phone:</strong> +260-211-123457<br>
-                            <strong>Email:</strong> admissions@lsc.edu.zm
+                            <strong>Email:</strong> <a href="mailto:applications@lsc.edu.zm">applications@lsc.edu.zm</a>
                         </p>
                         <p><strong>To talk to Enrolments, Call:</strong><br>
                             <i class="fas fa-phone" style="color:var(--primary-orange);"></i> <a href="tel:+260770359518">+260 770 359518</a><br>
@@ -6144,7 +6145,7 @@
                         <div class="card-icon"><i class="fas fa-users"></i></div>
                         <h3>Student Services</h3>
                         <p><strong>Phone:</strong> +260-211-123459<br>
-                            <strong>Email:</strong> lusakasouthuniversitycollege@gmail.com
+                            <strong>Email:</strong> <a href="mailto:registrar.office@lsc.zm">registrar.office@lsc.zm</a>
                         </p>
                         <p><strong>For:</strong> Student support, counseling, accommodation, activities</p>
                     </div>
@@ -6152,7 +6153,7 @@
                         <div class="card-icon"><i class="fas fa-briefcase"></i></div>
                         <h3>Career Services</h3>
                         <p><strong>Phone:</strong> +260-211-123460<br>
-                            <strong>Email:</strong> registrer@lsc.edu.zm
+                            <strong>Email:</strong> <a href="mailto:registrar.office@lsc.zm">registrar.office@lsc.zm</a>
                         </p>
                         <p><strong>For:</strong> Job placement, internships, career guidance</p>
                     </div>
@@ -6160,7 +6161,8 @@
                         <div class="card-icon"><i class="fas fa-headset"></i></div>
                         <h3>Customer Care</h3>
                         <p><strong>Phone:</strong> +260-211-123461<br>
-                            <strong>Email:</strong> lusakasouthuniversitycollege@gmail.com
+                            <strong>Email:</strong> <a href="mailto:registrar.office@lsc.zm">registrar.office@lsc.zm</a><br>
+                            <a href="mailto:applications@lsc.edu.zm">applications@lsc.edu.zm</a>
                         </p>
                         <p><strong>For:</strong> General inquiries, complaints, suggestions</p>
                     </div>
@@ -7389,7 +7391,8 @@
                     <p class="contact-info-item"><i class="fas fa-map-marker-alt"></i><span>Foxdale, Corner of Zambezi and Mutumbi Road<br>Lusaka, Zambia</span></p>
                     <p class="contact-info-item"><i class="fas fa-phone"></i><span>+260-211-292-299</span></p>
                     <p class="contact-info-item"><i class="fas fa-phone"></i><span>+260 770359518</span></p>
-                    <p class="contact-info-item"><i class="fas fa-envelope"></i><span><a href="mailto:lusakasouthuniversity@gmail.com" style="color:inherit;">lusakasouthuniversity@gmail.com</a></span></p>
+                    <p class="contact-info-item"><i class="fas fa-envelope"></i><span><a href="mailto:applications@lsc.edu.zm" style="color:inherit;">applications@lsc.edu.zm</a></span></p>
+                    <p class="contact-info-item"><i class="fas fa-envelope"></i><span><a href="mailto:registrar.office@lsc.zm" style="color:inherit;">registrar.office@lsc.zm</a></span></p>
                 </div>
                 <div class="footer-section">
                     <h3>Quick Links</h3>
@@ -7848,14 +7851,14 @@
                             if (error.message.includes('400')) {
                                 errorMessage = 'Please check all required fields and try again.';
                             } else if (error.message.includes('403')) {
-                                errorMessage = 'Form submission blocked. Please contact us directly at admissions@lsc.edu.zm';
+                                errorMessage = 'Form submission blocked. Please contact us directly at applications@lsc.edu.zm';
                             } else if (error.message.includes('429')) {
                                 errorMessage = 'Too many submissions. Please wait a moment and try again.';
                             } else if (error.message.includes('Failed to fetch')) {
                                 errorMessage = 'Network connection issue. Please check your internet and try again.';
                             }
 
-                            showErrorMessage(errorMessage + '<br><br>Alternative: Email us directly at <strong>admissions@lsc.edu.zm</strong>');
+                            showErrorMessage(errorMessage + '<br><br>Alternative: Email us directly at <strong>applications@lsc.edu.zm</strong>');
                         })
                         .finally(() => {
                             // Restore button
@@ -8073,7 +8076,7 @@
             const emailContent = generateEmailPreview(formObject, applicationId);
 
             // Log for testing
-            console.log('=== SIMULATED EMAIL TO admissions@lsc.edu.zm ===');
+            console.log('=== SIMULATED EMAIL TO applications@lsc.edu.zm ===');
             console.log('Subject:', emailContent.subject);
             console.log('Content:', emailContent.body);
             console.log('=== END SIMULATION ===');
@@ -8081,7 +8084,7 @@
             // Show success message with simulation note
             showSuccessMessage(
                 'Application Simulated Successfully! Ã°Å¸â€œÂ',
-                `<strong>Testing Mode:</strong> Your application would be sent to admissions@lsc.edu.zm<br><br>
+                `<strong>Testing Mode:</strong> Your application would be sent to applications@lsc.edu.zm<br><br>
                 Application ID: <strong>${applicationId}</strong><br><br>
                 Email Subject: "${emailContent.subject}"<br><br>
                 Check the browser console for the full email content that would be sent.<br><br>
@@ -9033,7 +9036,7 @@ Participants: ${data.participants}`;
     <script src="./js/payment-handler.js"></script>
 
     <!-- News & Events Manager Script -->
-    <script src="./js/news-events-manager.js?v=20260922d"></script>
+    <script src="./js/news-events-manager.js?v=20261204"></script>
 
     <!-- FAQs Display Manager Script -->
     <script src="./js/faq-display.js"></script>

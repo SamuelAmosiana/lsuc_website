@@ -8,7 +8,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $message = htmlspecialchars($_POST['message']);
     $application_type = isset($_POST['application_type']) ? htmlspecialchars($_POST['application_type']) : 'General Application';
 
-    $to      = "admissions@lsc.edu.zm"; // ✅ Your target email
+    $to      = "applications@lsc.edu.zm"; // ✅ Your target email
     $subject = "New $application_type - $name";
     $body    = "You have received a new application:\n\n".
                "Name: $name\n".
@@ -53,7 +53,7 @@ function sendWithSMTP($to, $subject, $body, $reply_to, $from_name) {
     $smtp_config = [
         'host' => 'mail.lsc.edu.zm',           // ❗ CHANGE THIS to your mail server
         'port' => 587,                         // Common: 587 (TLS), 465 (SSL), 25 (unsecured)
-        'username' => 'admissions@lsc.edu.zm', // ❗ CHANGE THIS to your email
+        'username' => 'applications@lsc.edu.zm', // ❗ CHANGE THIS to your email
         'password' => 'YOUR_EMAIL_PASSWORD',   // ❗ CHANGE THIS to your email password
         'encryption' => 'tls',                 // 'tls', 'ssl', or '' for none
         'timeout' => 30
